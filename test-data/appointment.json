@@ -1,0 +1,13 @@
+{
+    "Facility":[
+        "Hongkong CURA Healthcare Center",
+        "Seoul CURA Healthcare Center",
+        "Tokyo CURA Healthcare Center"
+    ],
+    "Radio":[
+        "medicare",
+        "medicaid",
+        "none"
+    ],
+    "Comment": "Comment"
+}
